@@ -1,0 +1,466 @@
+@media screen and (max-width:480px) {
+  .header-img {
+    display: block;
+    width: 100%;
+  }
+
+  #hero-section .imgg {
+    width: 100%;
+  }
+
+  #nav {
+    padding: 10px 20px;
+  }
+
+  #hero-section {
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    text-align: center;
+    padding: 20px;
+  }
+
+  #for-h1 {
+    width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+    order: 1;
+  }
+
+  #hero-section h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    color: #0F0E0E;
+    width: 100%;
+    line-height: 1.2;
+  }
+
+  #for-h1 p {
+    font-size: 13px;
+    color: #0F0E0E;
+    width: 100%;
+    line-height: 1.5;
+    margin-top: 10px;
+  }
+
+  #right-section {
+    display: none;
+    position: relative;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    order: 2;
+    top: 0;
+    right: 0;
+  }
+
+  #btn2,
+  #btn3 {
+    display: inline-block;
+    margin-top: 15px;
+    margin-right: 10px;
+  }
+
+  #btn2 a {
+    padding: 8px 12px;
+    font-size: 13px;
+  }
+
+  #btn3 {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+
+  /* --------------- */
+  .section2 {
+    padding: 20px 0px;
+
+  }
+
+  h2 {
+    text-align: center;
+    padding: 20% 10%;
+    color: #0F0E0E;
+    font-size: 64px;
+    font-weight: 600;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 2px;
+  }
+
+  .cards img {
+    transform: rotate(-20deg);
+    width: 100%;
+  }
+
+  .bg-light {
+    height: 60%;
+    width: 100%;
+    overflow: hidden;
+  }
+
+
+  .section2 h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0F0E0E;
+  }
+
+  .section2 p {
+    color: #0077B6;
+    font-size: 23px;
+    font-weight: 600;
+  }
+
+  #btn4 {
+    border-radius: 0;
+  }
+
+
+  #section3 {
+    flex-wrap: wrap;
+    padding: 30px 30px;
+  }
+
+  .section3-text {
+    padding-right: 10px;
+    width: 100%;
+  }
+
+  .section3-image img {
+    width: 200px;
+  }
+
+
+  #btn5 {
+    margin-bottom: 30px;
+  }
+
+  .section4 {
+    padding: 20px;
+  }
+
+  .section4a h3 {
+    font-size: 45px;
+  }
+
+  .section4a h4 {
+    font-size: 15px;
+  }
+
+  .section4b {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+
+  .footer {
+    padding: 20px;
+    flex-wrap: wrap;
+
+  }
+
+  .side1 {
+    width: 500px;
+  }
+
+  .side2 ul {
+    width: 100%;
+    text-align: start;
+  }
+
+}
+
+@media (min-width:481px) and (max-width:768px) {
+
+  .header-img {
+    display: block;
+    width: 100%;
+  }
+
+  body #hero-section .imgg {
+    width: 100%;
+  }
+
+  #right-section {
+    display: none;
+  }
+
+  #hero-section {
+    padding: 40px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #for-h1,
+  #right-section {
+    width: 100%;
+    height: auto;
+  }
+
+  #hero-section h1 {
+    font-size: 4rem;
+    width: 100%;
+  }
+
+  #for-h1 p {
+    width: 100%;
+    font-size: 15px;
+  }
+
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 10px;
+    margin: 10px;
+  }
+
+  .section2 h3 {
+    font-size: 18px;
+    font-weight: 600;
+    color: #0F0E0E;
+  }
+
+  #btn4 {
+    border-radius: 0;
+  }
+
+
+  #section3 {
+    flex-wrap: wrap;
+    padding: 30px 30px;
+  }
+
+  .section3-text {
+    padding-right: 10px;
+    width: 100%;
+  }
+
+  .section3-image img {
+    width: 300px;
+  }
+
+
+  #btn5 {
+    margin-bottom: 30px;
+  }
+
+  .section4 {
+    padding: 20px;
+
+  }
+
+  .section4a h3 {
+    font-size: 45px;
+
+  }
+
+  .section4a h4 {
+    font-size: 15px;
+  }
+
+  .section4b {
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+
+
+  .footer {
+    padding: 20px;
+    flex-wrap: wrap;
+  }
+
+  .side1 {
+    width: 500px;
+  }
+
+  .side2 ul {
+    width: 100%;
+    text-align: start;
+  }
+
+}
+
+
+@media (min-width:769px) and (max-width:1279px) {
+
+  .header-img {
+    display: block;
+    width: 80%;
+  }
+
+  #right-section {
+    display: none;
+  }
+
+  #hero-section .imgg {
+    width: 80%;
+  }
+
+  #hero-section {
+    padding: 40px;
+    gap: 50px;
+    flex-direction: column;
+    text-align: center;
+  }
+
+  #for-h1,
+  #right-section {
+    width: 100%;
+    height: auto;
+  }
+
+  #hero-section h1 {
+    font-size: 4rem;
+    width: 100%;
+  }
+
+  #for-h1 p {
+    width: 100%;
+    font-size: 15px;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    padding: 10px;
+    margin: 10px;
+  }
+
+
+  #btn4 {
+    border-radius: 0;
+  }
+
+
+  .section2 h3 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #0F0E0E;
+  }
+
+  .section2 p {
+    color: #0077B6;
+    font-size: 23px;
+    font-weight: 600;
+  }
+
+  #btn4 {
+    border-radius: 0;
+  }
+
+
+  #section3 {
+    flex-wrap: wrap;
+    padding: 30px 30px;
+  }
+
+  .section3-text {
+    padding-right: 10px;
+    width: 100%;
+  }
+
+  .section3-image img {
+    width: 400px;
+  }
+
+
+  #btn5 {
+    margin-bottom: 30px;
+  }
+
+  .section4 {
+    padding: 100px 120px 30px 120px;
+
+  }
+
+  .section4a {
+    text-align: center;
+  }
+
+  .section4a h3 {
+    font-size: 61px;
+    font-weight: 600;
+    color: #0F0E0E;
+
+  }
+
+  .section4a h4 {
+    font-size: 26px;
+    color: #0F0E0E;
+    padding-bottom: 20px;
+
+  }
+
+  .section4b {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .review {
+    width: 150%;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .review p {
+    font-size: 16px;
+  }
+
+  .review h3 {
+    text-align: center;
+    padding: 20px 0px 10px 0px;
+  }
+
+  .review img {
+    /* width: 35%; */
+    align-items: center;
+    border-radius: 50%;
+  }
+
+  #img1 {
+    width: 60%;
+    height: 125px;
+  }
+
+  #img2 {
+    width: 60%;
+
+  }
+
+  #img3 {
+    width: 60%;
+  }
+
+
+
+  .footer {
+    padding: 20px;
+    flex-wrap: wrap;
+
+  }
+
+  .side1 {
+    width: 500px;
+  }
+
+  .side2 ul {
+    width: 100%;
+    text-align: start;
+  }
+
+}
